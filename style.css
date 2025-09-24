@@ -1,0 +1,21 @@
+*{
+    background-color: aliceblue;
+    text-align: center;
+}
+
+/* body{
+background-color:rgba(246, 127, 255, 0.071);
+} */
+
+
+.heading{
+     text-align: center;
+     background-color: rgba(255, 21, 0, 0.211);
+}
+#anime{
+    text-align: right;
+    background-color: blueviolet;
+}
+.anime{
+    background-color: brown;
+}
